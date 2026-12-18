@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[87728],{87728:(I,E,S)=>{S.r(E),S.d(E,{default:()=>N});var _=S(65364);let N={IMPRESSION_EYEBROW:_.env.NEXT_PUBLIC_IMPRESSION_EYEBROW||"NOTES & IDEAS",IMPRESSION_TITLE:_.env.NEXT_PUBLIC_IMPRESSION_TITLE||"",IMPRESSION_DESCRIPTION:_.env.NEXT_PUBLIC_IMPRESSION_DESCRIPTION||"记录技术、学习与生活"}}}]);

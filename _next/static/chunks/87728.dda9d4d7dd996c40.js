@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[87728],{87728:(E,I,e)=>{e.r(I),e.d(I,{default:()=>_});var S=e(65364);let _={IMPRESSION_EYEBROW:S.env.NEXT_PUBLIC_IMPRESSION_EYEBROW||"NOTES & IDEAS",IMPRESSION_TITLE:S.env.NEXT_PUBLIC_IMPRESSION_TITLE||"",IMPRESSION_DESCRIPTION:"Notes on technology, learning, and everyday life."}}}]);

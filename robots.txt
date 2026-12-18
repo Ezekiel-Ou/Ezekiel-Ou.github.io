@@ -4,9 +4,9 @@
     Allow: /
   
     # Host
-    Host: https://preview.tangly1024.com
+    Host: https://ezekiel-ou.github.io/
   
     # Sitemaps
-    Sitemap: https://preview.tangly1024.com/sitemap.xml
+    Sitemap: https://ezekiel-ou.github.io//sitemap.xml
   
     
